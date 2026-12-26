@@ -1,0 +1,6 @@
+Bronze_Claims_Header.csv: 106069 rows OK
+Messy_Members.csv: 20203 rows OK
+Messy_Providers.csv: 5050 rows OK
+Messy_Payments.csv: 90917 rows OK
+Messy_Denials.csv: 35356 rows OK
+No new data
